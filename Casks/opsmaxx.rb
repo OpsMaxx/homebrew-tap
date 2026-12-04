@@ -1,9 +1,9 @@
 cask "opsmaxx" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.66.0"
-  sha256 arm:   "e008b4658973a95849b13a2b32938f475550c2956456fdc9cba43734bcde6692",
-         intel: "fdacecc3fab1d507d461a8ce48e8f964b591f128d795239e96a51aab48ab4aa9"
+  version "0.66.1"
+  sha256 arm:   "2a7e94b69f82f1fcad705b3dc344c39b15106957e629aa5cc6de27533e21996f",
+         intel: "792e05f61b53c48fe84e925f78dea298cf85c5ad0b2eefd482374bbbb90ad818"
 
   url "https://github.com/OpsMaxx/OpsMaxx/releases/download/v#{version}/OpsMaxx-#{version}-#{arch}.dmg"
   name "OpsMaxx"
